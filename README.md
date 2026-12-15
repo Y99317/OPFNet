@@ -1,1 +1,1 @@
-The source code will be made publicly available upon publication of the paper.
+The source code of OPFNet will be released here upon acceptance of the paper.
